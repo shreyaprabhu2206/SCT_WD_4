@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <aside class="sidebar">
+            <h2 class="logo">Tasks<span>.</span></h2>
+
+            <p class="sidebar-heading">MENU</p>
+
+            <nav class="filters">
+                <button class="filter active" data-filter="all">All Tasks</button>
+                <button class="filter" data-filter="pending">Pending</button>
+                <button class="filter" data-filter="completed">Completed</button>
+            </nav>
+
+            <div class="list-section">
+                <p class="sidebar-heading">MY LISTS</p>
+                <div id="list-container"></div>
+                <button id="add-list-btn" class="add-list-btn">+ Add New List</button>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <div>
+                    <p class="welcome">STAY ORGANIZED</p>
+                    <h1>My Tasks</h1>
+                </div>
+                <div class="date-display" id="today-date"></div>
+            </header>
+
+            <section class="task-form-section">
+                <h2>Add a New Task</h2>
+
+                <form id="task-form">
+                    <input
+                        type="text"
+                        id="task-input"
+                        placeholder="What do you need to do?"
+                        required
+                    >
+
+                    <div class="form-options">
+                        <select id="task-list">
+                            <option value="Personal">Personal</option>
+                        </select>
+
+                        <input type="date" id="task-date" aria-label="Task due date">
+                        <input type="time" id="task-time" aria-label="Task due time">
+
+                        <button type="submit" class="add-btn">+ Add Task</button>
+                    </div>
+                </form>
+            </section>
+
+            <section class="tasks-section">
+                <div class="task-heading">
+                    <h2 id="task-heading">All Tasks</h2>
+                    <span id="task-count">0 tasks</span>
+                </div>
+
+                <div id="tasks-container"></div>
+
+                <p id="empty-message" class="empty-message">
+                    No tasks yet. Add a task to get started!
+                </p>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
